@@ -3,7 +3,7 @@ name = input("Enter student name: ").strip().title()
 address = input("Enter address: ").strip().title()
 course = input("Enter course: ").strip().upper()
 
-print("\n--- Student Information ---")
+print("\nStudent Information ")
 print(f"Name: {name}")
 print(f"Address: {address}")
 print(f"Course: {course}")
@@ -15,7 +15,7 @@ marks = [85, 78, 90, 82, 75]
 subjects.append("Statistics")
 marks.append(88)
 
-print("\n--- Subjects and Marks ---")
+print("\nSubjects and Marks")
 
 for i in range(len(subjects)):
     print(f"{subjects[i]}: {marks[i]}")
@@ -101,4 +101,3 @@ for i in range(len(subjects)):
 print(f"\nTotal Marks: {total}")
 print(f"Average Marks: {average}")
 
-print("\n====================================")
