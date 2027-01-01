@@ -1,0 +1,1 @@
+# Memory management is the process of allocating and freeing memory used by objects during program execution.
